@@ -28,7 +28,7 @@ A **stateless, safety-first healthcare chatbot** that predicts likely conditions
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/riteshkatekar/Medical_Chatbot.git
+git https://github.com/sakshigujar26/Medical_Chatbot.git
 cd Medical_Chatbot
 
 ```
